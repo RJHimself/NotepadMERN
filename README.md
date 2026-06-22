@@ -9,6 +9,12 @@
 
 ---
 
+<p align="center">
+  <img src="./Images/Automated_Tests.png" alt="Notes home screen" width="900">
+</p>
+
+---
+
 ## Project Overview
 
 Google Keep Clone is a **development and demonstration project** — a full-stack note-taking application inspired by Google Keep. It is intended for local development, learning, and portfolio demos. It is **not production-ready** and should not be deployed as-is without additional hardening.
